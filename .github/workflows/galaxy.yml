@@ -9,7 +9,7 @@ on:
 jobs:
   deploy:
     # docs: https://github.com/telekom-mms/.github#publish-collection-to-ansible-galaxy
-    uses: telekom-mms/.github/.github/workflows/ansible-galaxy-publish.yml@main
+    uses: telekom-mms/.github/.github/workflows/ansible-galaxy-publish.yml@289f06992376d0798b97ff8589383f888915f7cb # main
     secrets:
       GALAXY_API_KEY: ${{ secrets.GALAXY_API_KEY }}
       GH_BRANCH_PROTECTION_APP_TOKEN: ${{ secrets.GH_BRANCH_PROTECTION_APP_TOKEN }}
